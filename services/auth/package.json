@@ -21,7 +21,7 @@
     "rxjs": "^7.8.1",
     "@nestjs/typeorm": "^11.0.0",
     "pg": "^8.13.0",
-    "typeorm": "^0.3.20",
+    "typeorm": "^1.1.4",
     "bcryptjs": "^3.0.2",
     "jsonwebtoken": "^9.0.2"
   },
