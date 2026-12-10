@@ -21,7 +21,7 @@
     "rxjs": "^7.8.1",
     "@nestjs/typeorm": "^11.0.0",
     "pg": "^8.13.0",
-    "typeorm": "^0.3.20"
+    "typeorm": "^1.1.4"
   },
   "devDependencies": {
     "@types/supertest": "^6.0.2",
